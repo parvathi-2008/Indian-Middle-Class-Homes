@@ -1,0 +1,183 @@
+html,body {
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(130deg, #e3f2fd 50%, #fffde7 100%);
+    color: #1d293f;
+}
+.header {
+    background: linear-gradient(to right, #1565c0 70%, #00bcd4 100%);
+    padding: 24px 0 12px 0;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+    text-align: center;
+}
+.logo {
+    font-size: 2.1rem;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+header h1 {
+    color: white;
+    font-size: 2.3rem;
+    margin-bottom: 7px;
+    text-shadow: 1px 2px 2px rgba(0,0,0,0.08);
+}
+nav {
+    margin-top: 6px;
+}
+nav a {
+    display: inline-block;
+    color: #ffe7c1;
+    text-decoration: none;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    padding: 8px 20px;
+    margin: 0 7px;
+    transition: background .2s;
+}
+nav a:hover {
+    background: #eeffde;
+    color: #1565c0;
+}
+
+.hero {
+    background: linear-gradient(90deg,#e3f2fd 60%,#fff8e1 100%);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(21,101,192,0.06);
+    text-align: center;
+    margin: 34px auto 28px auto;
+    max-width: 900px;
+    padding: 36px 16px;
+}
+.hero h2 {
+    color:#1565c0;
+    font-size:2em;
+    margin-bottom:14px;
+}
+.hero p {
+    font-size:1.13em;
+    margin-bottom:20px;
+}
+.cta-btn {
+    background: linear-gradient(90deg,#1565c0 70%,#00bcd4 100%);
+    color: #fffde7;
+    font-weight:bold;
+    padding:12px 34px;
+    border-radius:18px;
+    text-decoration:none;
+    font-size:1.12em;
+    border:none;
+    box-shadow:0 4px 16px rgba(21,101,192,0.08);
+    transition: background 0.22s;
+}
+.cta-btn:hover {
+    background: linear-gradient(90deg,#00bcd4 60%,#1565c0 100%);
+    color:#1565c0;
+}
+main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+section {
+    margin-bottom:40px;
+    padding:18px 8px;
+}
+h2 {
+    color:#1565c0;
+    margin-bottom:17px;
+    font-weight:700;
+    font-size:1.34em;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 22px;
+}
+.card {
+    background: #eeffde;
+    border-radius: 13px;
+    box-shadow:0 2px 12px rgba(0,188,212,0.09);
+    padding:22px 18px 18px 18px;
+    text-align: center;
+    color: #13343e;
+    transition: box-shadow .2s;
+    margin-bottom:0;
+}
+.card span {
+    display:block;
+    font-size:2.2rem;
+    margin-bottom:6px;
+}
+.card:hover {
+    box-shadow:0 8px 28px rgba(76,175,80,0.16);
+}
+.card h3 {
+    margin:8px 0 10px 0;
+    font-size:1.07em;
+    color: #1565c0;
+}
+.panel-list {
+    background: #fffde7;
+    border-radius: 14px;
+    padding: 16px 28px;
+    color: #b57819;
+    font-size:.97em;
+    box-shadow:0 2px 9px rgba(163,92,23,0.08);
+    margin-bottom:0;
+}
+.panel-list li {
+    margin-bottom:13px;
+    font-weight:500;
+}
+form {
+    background: #e3f2fd;
+    border-radius: 11px;
+    padding: 26px;
+    max-width:370px;
+    box-shadow:0 2px 12px rgba(33,150,243,0.11);
+    margin-top:12px;
+}
+form label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: #13343e;
+}
+form input, form select {
+    width: 100%;
+    padding:11px 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    background: #fceed2;
+    margin-bottom:14px;
+    font-size:1.05em;
+}
+form button {
+    padding: 12px 22px;
+    background: linear-gradient(90deg, #1565c0 65%, #00bcd4 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.06rem;
+    box-shadow: 0 2px 12px rgba(0,188,212,0.11);
+    transition: background 0.16s;
+}
+form button:hover {
+    background: linear-gradient(90deg, #00bcd4 70%, #1565c0 100%);
+    color:#1565c0;
+}
+footer {
+    background: #1565c0;
+    color: #ffe7c1;
+    text-align: center;
+    padding: 22px 0 17px 0;
+    font-size: 1rem;
+    margin-top: 34px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.045);
+}
